@@ -1,4 +1,4 @@
-Algoritmo "avaliacao_discursiva01_thiago_castro"
+Algoritmo "teste de lanchonete"
 Var
    menu,qtde,lanches,acompanhamentos,bebidas:inteiro
    totlan,totacomp,totbeb,totvenda:real
